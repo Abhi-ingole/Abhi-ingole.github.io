@@ -85,6 +85,18 @@
     },
     {
       "@type": "SoftwareApplication",
+      "name": "SEO Agent",
+      "alternateName": "INGOVIQ Flow: SEO Agent",
+      "brand": { "@type": "Brand", "name": "INGOVIQ AI" },
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web browser",
+      "url": "https://ingoviqai.pages.dev/agents/seo-agent",
+      "image": "https://abhi-ingole.github.io/images/seo-agent-report.webp",
+      "description": "AI agent for small business websites: a daily website check and a weekly email report with website health, Google numbers and what to fix first.",
+      "author": { "@id": "https://abhi-ingole.github.io/#abhishek-ingole" }
+    },
+    {
+      "@type": "SoftwareApplication",
       "name": "TeamLead",
       "alternateName": "TeamLead by INGOVIQ",
       "brand": { "@type": "Brand", "name": "INGOVIQ AI" },
@@ -442,7 +454,7 @@ footer{padding:36px 0 48px;color:var(--slate);font-size:14px;display:flex;justif
     <section id="agents" aria-labelledby="agents-h">
       <span class="kicker">AI agents by INGOVIQ Flow</span>
       <h2 class="sec" id="agents-h">AI agents that do the repeat work</h2>
-      <p class="intro">INGOVIQ Flow is the AI agents part of my company. Each agent runs inside the client’s own Google account, prepares the messages, and waits for a person to approve them. I built both without n8n or paid services.</p>
+      <p class="intro">INGOVIQ Flow is the AI agents part of my company. Each agent does one job and leaves the decisions to a person. I built all three with Google Apps Script, without n8n or paid services.</p>
       <div class="prods">
         <article class="prod" aria-labelledby="a1-h">
           <div class="prod-media" data-gallery>
@@ -466,7 +478,29 @@ footer{padding:36px 0 48px;color:var(--slate);font-size:14px;display:flex;justif
             <div class="links"><a class="btn solid" href="https://ingoviqai.pages.dev/for/coaching-classes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>See the agent</a><a class="btn" href="https://ingoviqai.pages.dev/flow" target="_blank" rel="noopener">All agents</a></div>
           </div>
         </article>
-        <article class="prod flip" aria-labelledby="a2-h">
+        <article class="prod flip" aria-labelledby="a3-h">
+          <div class="prod-media" data-gallery>
+            <div class="frame">
+              <div class="bar"><i></i><i></i><i></i><span>Sample report with example data</span></div>
+              <img data-main src="images/seo-agent-report.webp" width="1440" height="900" alt="SEO Agent: a sample weekly report with website health, Google clicks and position, and what to fix first" loading="lazy" decoding="async">
+            </div>
+            <div class="thumbs">
+              <button type="button" aria-pressed="true" data-src="images/seo-agent-report.webp" data-alt="SEO Agent: a sample weekly report with website health, Google clicks and position, and what to fix first"><img src="images/seo-agent-report.webp" alt="" loading="lazy"><span>Weekly report</span></button>
+              <button type="button" aria-pressed="false" data-src="images/seo-agent-audit.webp" data-alt="SEO Agent: a sample alert email beside the list of problems in Google Sheets"><img src="images/seo-agent-audit.webp" alt="" loading="lazy"><span>Alert and audit</span></button>
+            </div>
+          </div>
+          <div class="prod-copy">
+            <div class="brand"><b>INGOVIQ Flow</b>Free pilot open</div>
+            <h3 id="a3-h">SEO Agent</h3>
+            <p class="tag">For any business with a website</p>
+            <p>Checks a website every day, and every Monday emails a clear report on its health, its Google numbers and what to fix first.</p>
+            <ul class="ticks"><li>Finds broken links, hidden pages, missing titles and redirect mistakes</li><li>Sends an alert only when a serious problem is new</li><li>Compares Google clicks and position with the 28 days before</li><li>Reads the website only; a person decides every change</li></ul>
+            <div class="nums"><div><b>80</b><span>pages checked, at most</span></div><div><b>1</b><span>report every Monday</span></div><div><b>15</b><span>day free pilot</span></div></div>
+            <ul class="chips" aria-label="Built with"><li>Google Apps Script</li><li>Search Console API</li><li>Google Sheets</li><li>JavaScript</li><li>HTML email</li></ul>
+            <div class="links"><a class="btn solid" href="https://ingoviqai.pages.dev/agents/seo-agent" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>See the agent</a></div>
+          </div>
+        </article>
+        <article class="prod" aria-labelledby="a2-h">
           <div class="prod-media" data-gallery>
             <div class="frame">
               <div class="bar"><i></i><i></i><i></i><span>Demo with invented people</span></div>
